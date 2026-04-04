@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #3a0066, #0a0014 70%);
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CARD */
+.container {
+  width: 90%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 30px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 0 40px rgba(140, 0, 255, 0.25),
+    inset 0 0 20px rgba(255,255,255,0.05);
+
+  text-align: center;
+}
+
+/* TITLE */
+h1 {
+  color: #d580ff;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* TEXT BOXES */
+.box {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px 0;
+  font-size: 16px;
+  min-height: 40px;
+}
+
+/* BUTTONS */
+button {
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(45deg, #a855f7, #d580ff);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* LABELS */
+.label {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+/* GLOW LINE */
+.line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #a855f7, transparent);
+  margin: 20px 0;
+}
