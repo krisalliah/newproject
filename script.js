@@ -53,7 +53,7 @@ function join() {
 
   const room = Math.random().toString(36).substring(2,8);
 
-  const link = window.location.origin + window.location.pathname + "?room=" + room;
+  const link = window.location.href.split('?')[0] + "?room=" + room;
 
   alert("Send this link to connect 💜:\n\n" + link);
 }
