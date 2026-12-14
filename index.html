@@ -2,35 +2,118 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>For Us 💜</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kris Alliah | Graphic Designer, Virtual Assistant, Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" type="image/png" href="images/Logo.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 
-<div class="container">
-  <div class="box">
-    <input id="username" placeholder="Enter your name..." style="width:80%;padding:10px;border-radius:10px;border:none;">
-    <br><br>
-    <button onclick="join()">Join Connection 💜</button>
+<header class="nav">
+  <a class="logo" href="#top">kris.</a>
+  <div class="nav-right">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+      <span class="thumb">
+        <svg class="moon" viewBox="0 0 24 24" width="14" height="14" fill="#050814"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#050814" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="#050814"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+      </span>
+    </button>
   </div>
-  <h1>Talk To Me 💜</h1>
-  <div class="subtitle">No matter the language… I’ll understand you</div>
+</header>
 
-  <div class="line"></div>
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag"><span class="dot"></span> Open for freelance projects</p>
+      <h1>Kris Alliah</h1>
+      <p class="role"><span id="typed"></span><span class="caret"></span></p>
+      <p class="lead">I design sharp visuals, keep your day organized, and dig up the facts you need. Based in the Philippines, working worldwide.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Hire me on Fiverr</a>
+      </div>
+    </div>
 
-<button onclick="startHindi()">Speak Hindi 🎤</button>
-<button onclick="startTagalog()">Speak Cebuano 🎤</button>
+    <div class="hero-photo" id="tilt">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="frame">
+        <img src="pic.jpg" alt="Portrait of Kris Alliah" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="fallback">K</div>
+        <span class="scan"></span>
+      </div>
+      <span class="chip c1">Graphic design</span>
+      <span class="chip c2">Virtual assistance</span>
+      <span class="chip c3">Research</span>
+    </div>
+  </section>
 
-  <div class="label">You said</div>
-  <div class="box" id="original"></div>
+  <section id="about" class="block">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <p>I'm a detail-oriented freelancer who enjoys turning rough ideas into clean, finished work. I make social media graphics, logos, and presentations, and I also support busy clients with email, scheduling, data entry, and well-sourced research.</p>
+      <ul class="stats">
+        <li><b data-count="2">0</b><span>years of experience</span></li>
+        <li><b data-count="3">0</b><span>core services</span></li>
+        <li><b data-count="24">0</b><span>hour reply goal</span></li>
+      </ul>
+    </div>
+  </section>
 
-  <div class="label">Translated</div>
-  <div class="box" id="translated"></div>
-</div>
+  <section id="services" class="block">
+    <h2>What I do</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Graphic design</h3>
+        <p>Social media graphics, logos, posters, and presentation decks with a consistent look.</p>
+        <small>Canva, Photoshop, Illustrator</small>
+      </article>
+      <article class="card">
+        <h3>Virtual assistance</h3>
+        <p>Inbox and calendar management, data entry, and day-to-day admin handled on time.</p>
+        <small>Google Workspace, Microsoft Office, Notion</small>
+      </article>
+      <article class="card">
+        <h3>Research</h3>
+        <p>Online and market research, fact-checking, and clear summaries you can act on.</p>
+        <small>Reports, summaries, data gathering</small>
+      </article>
+    </div>
+  </section>
 
+  <section id="work" class="block">
+    <h2>Selected work</h2>
+    <p class="hint">Replace these tiles with your own designs: put each image in an <code>images</code> folder and set it as the tile's background in <code>style.css</code>.</p>
+    <div class="grid">
+      <figure class="tile t1"><figcaption>Social media pack</figcaption></figure>
+      <figure class="tile t2"><figcaption>Logo design</figcaption></figure>
+      <figure class="tile t3"><figcaption>Presentation deck</figcaption></figure>
+      <figure class="tile t4"><figcaption>Poster</figcaption></figure>
+      <figure class="tile t5"><figcaption>Research report</figcaption></figure>
+      <figure class="tile t6"><figcaption>Brand kit</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="contact" class="block contact">
+    <h2>Let's work together</h2>
+    <p>Send me your brief on Fiverr and I'll reply within 24 hours.</p>
+    <a class="btn primary" href="https://www.fiverr.com/krisalliah" target="_blank" rel="noopener">Message me on Fiverr</a>
+    <a class="mail" href="mailto:alliahkrisdaungcay@gmail.com">alliahkrisdaungcay@gmail.com</a>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Kris Alliah</footer>
 <script src="script.js"></script>
-
 </body>
 </html>
